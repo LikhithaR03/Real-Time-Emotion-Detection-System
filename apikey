@@ -1,0 +1,13 @@
+
+API KEY LINK
+GROQ_API_KEY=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
+
+How to run backend
+cd backend
+python -m venv .venv
+.venv\Scripts\activate
+python app.py
+
+Forntend 
+cd frontend 
+npm start
